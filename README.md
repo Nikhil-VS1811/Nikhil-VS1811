@@ -1,77 +1,37 @@
-# Hi 👋, I'm Nikhil V S
-### Systems Engineer • High-Throughput Backends • AI/LLM Orchestration • 8.91 CGPA
+# Nikhil V S
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikhil-vs/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Nikhilvs1811/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://nikhilvs.dev/)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nikhilvenkatesh1811@gmail.com)
+Backend Systems, Applied ML & Open Source · Bengaluru, India · B.E. ISE (VTU, 2027, 8.91 CGPA)
 
----
+[Portfolio](https://nikhilvs.dev/) · [LinkedIn](https://www.linkedin.com/in/nikhil-vs/) · [LeetCode](https://leetcode.com/u/Nikhilvs1811/) · nikhilvenkatesh1811@gmail.com
 
-### 🏆 Key Highlights & Accolades
-- 🥇 **All India Rank (AIR) 1200** — Amazon ML Challenge 2026; Advanced to SOP round of Amazon ML Summer School (Top 25k / 130k+ applicants).
-- 🚀 **Top 150 Builder Across India** — *India Builds with Claude* (recognized by Peak XV Partners, Anthropic, and Razorpay).
-- ☁️ **AWS Academy Graduate** — Cloud Foundations certified.
-- 💻 **Competitive Programming** — 300+ DSA problems solved (LeetCode Contest Rating ~1466, 1st Place in CodeWars at EWIT).
-- 🌐 **Open Source Contributor** — Merged PRs across GirlScript Summer of Code (GSSoC) and Open Source India Connect.
+Final-year Information Science & Engineering undergrad focusing on Python/TypeScript backend systems, PostgreSQL performance, testing/reliability, and applied ML pipelines.\
+Formerly Data Analyst Intern at **Bluestock Fintech** (Python ETL & REST APIs, 28% PostgreSQL latency reduction via B-tree indexing, 92%+ `pytest` branch coverage).
 
----
+## Open Source Contributions
 
-### 👨‍💻 Engineering Profile
-- 🎓 **Final-year B.E. in Information Science & Engineering** at East West Institute of Technology, Bengaluru (CGPA: **8.91 / 10.0**).
-- ⚡ **Core Engineering:** Low-latency API design, event-driven DAG execution engines, distributed systems fundamentals, and static analysis security tooling.
-- 🧪 **Testing & Quality First:** Strong focus on automated testing suites (PyTest, unittest), CI/CD pipelines, and verifiable latency metrics (p50/p95 benchmarking).
+- **KubeEdge ([`kubeedge/ianvs`](https://github.com/kubeedge/ianvs/issues/836#issuecomment-5386838957))** — Contributing to Kubernetes edge AI benchmarking tooling (CNCF).
+- **Gammapy ([`gammapy/gammapy`](https://github.com/gammapy/gammapy/pull/7145))** — Bugfix contribution in `gammapy.stats` (`cash` / `cstat` `truncation_value` validation).
+- **GirlScript Summer of Code (GSSoC '26)** — AI Agents & Open Source Contributor.
 
----
+## Selected Systems
 
-### 🧰 Tech Stack & Tools
+| Project | Stack | Implementation and results |
+| --- | --- | --- |
+| **[NodeBase](https://github.com/Nikhil-VS1811/nodebase-ai-workflow-builder)** | TypeScript, Next.js, PostgreSQL, Prisma, Inngest | 10-node visual DAG workflow engine with durable step retries, HMAC-SHA256 webhooks, AES-256-GCM credential encryption, 135 `node:test` checks. Local benchmarks measured `11.98–15.09ms p95` ingestion, `<8.5ms p95` CRUD, `0.57ms p95` Realtime SDK. [Live](https://nodebase-ai-workflow-builder.vercel.app/) |
+| **[AI-Code-Reviewer](https://github.com/Nikhil-VS1811/AI-Code-Reviewer)** | Python, FastAPI, PostgreSQL, Docker, Ollama, GitHub Actions | Deterministic 14-rule comment-masking regex S&#65;ST scanner across 7 extensions (`220k–257k LOC/sec` local in-memory scan), local Ollama single-file review with Pydantic validation, `<3ms p95` CRUD, 49 tests (`43 unittest` + `6 node:test`). [Live](https://ai-code-reviewer-seven-brown.vercel.app/) |
+| **[Fraud Detection API](https://github.com/Nikhil-VS1811/fraud-detection-system)** | Python, FastAPI, XGBoost, TreeSHAP, PostgreSQL, Docker | Leak-free XGBoost + training-fold SMOTE pipeline on 284,807 transactions (`97.92% ROC-AUC`, `88.78% recall` on held-out test, `87.78% recall`, `86.37% PR-AUC` deduplicated), `4.08ms p50 / 5.32ms p95` (~`228 req/s`), PostgreSQL audit logs, 15 `unittest` checks. [Live](https://fraud-frontend-vxzh.onrender.com/) |
+| **[Type 2 Diabetes Glucose Digital Twin](https://github.com/AkshayAlgoX/T2D-Glucose-Digital-Twin)** | Python, PyTorch, UKF, TFT, HL7 FHIR | National Top 10 (Happiest Health 2026). 14-state physiological ODE + UKF + Temporal Fusion Transformer (`23.0 mg/dL` 60-min MAE vs `26.2` baseline on 11 held-out patients). |
 
-**Languages & Fundamentals:**  
-`Python` • `Java` • `C++` • `TypeScript` • `JavaScript` • `SQL` • `Data Structures & Algorithms` • `Object-Oriented Design (OOD)`
+## Core Toolkit
 
-**Backend, Systems & Cloud:**  
-`FastAPI` • `PostgreSQL` • `Amazon Web Services (AWS)` • `Docker` • `Node.js` • `Prisma` • `tRPC` • `Inngest` • `RESTful APIs` • `Microservices`
+**Languages:** Python, SQL, TypeScript, C++\
+**Backend & Data:** FastAPI, Next.js, Node.js, React, PostgreSQL (ACID, indexing, `EXPLAIN ANALYZE`), Prisma, Inngest, REST APIs\
+**ML & LLMs:** XGBoost, LightGBM, Scikit-learn, PyTorch, TreeSHAP, Pandas, Ollama, Pydantic\
+**Infra & Testing:** Docker, GitHub Actions (CI/CD), AWS, Oracle Cloud (OCI), Kubernetes (KubeEdge), `pytest`, `unittest`, `node:test`, Git
 
-**AI, ML & Workflow Automation:**  
-`Generative AI / LLM Orchestration` • `XGBoost` • `Scikit-Learn` • `PyTorch` • `RAG` • `Ollama (Local SLMs)` • `SHAP Explainability`
+## Highlights
 
-**Testing & DevOps:**  
-`PyTest` • `unittest` • `Automated Integration Testing` • `CI/CD Pipelines` • `Git / GitHub`
-
----
-
-### 🚀 Featured Systems & Projects
-
-#### ⚙️ [NodeBase — Distributed Event-Driven DAG Engine](https://github.com/Nikhil-VS1811/nodebase-ai-workflow-builder)
-*Visual, drag-and-drop workflow platform with an asynchronous DAG execution engine.*  
-**Live App:** [nodebase-ai-workflow-builder.vercel.app](https://nodebase-ai-workflow-builder.vercel.app/login) | **Tech:** `Next.js` • `TypeScript` • `Prisma` • `PostgreSQL` • `Inngest` • `WebSockets`
-- **Throughput:** Measures **11.98–15.09ms p95** webhook ingestion (HMAC Stripe, Google Forms) and **<8.5ms p95** transactional 10-node PostgreSQL CRUD operations.
-- **Real-Time State:** Streams live node execution status to a React Flow canvas via Inngest Realtime WebSockets (**0.57ms p95** publish/receive latency).
-- **Fault-Tolerant AI:** Unified multi-model orchestration (OpenAI, Gemini, Claude) with durable step execution, credential encryption (AES-256-GCM), and exponential backoff retries.
-- **Reliability:** Covered by **135+ automated tests**.
-
----
-
-#### 🤖 [AI Code Review System & SAST Scanner](https://github.com/Nikhil-VS1811/AI-Code-Reviewer)
-*Full-stack automated code review and security engine powered by local LLMs and in-memory static analysis.*  
-**Live App:** [ai-code-reviewer-seven-brown.vercel.app](https://ai-code-reviewer-seven-brown.vercel.app/) | **Tech:** `Python` • `FastAPI` • `PostgreSQL` • `React` • `Docker` • `Ollama (Qwen2.5-Coder)`
-- **Algorithmic Throughput:** Custom in-memory 14-rule SAST scanner processing **220,000–257,000 LOC/sec** (~2,046 files/sec) with comment masking and line-level AST detection.
-- **Low Latency Backend:** Sub-**3ms p95** database CRUD latency and JWT session authentication at **1.43ms p95**.
-- **Fault Tolerance:** Robust Pydantic schema validation for malformed JSON recovery and score clamping, backed by **50 automated PyTest checks**.
-
----
-
-#### 💳 [Predictive ML Fraud Detection System](https://github.com/Nikhil-VS1811/fraud-detection-system)
-*High-throughput transaction risk evaluation microservice with explainable AI.*  
-**Live App:** [fraud-frontend-vxzh.onrender.com](https://fraud-frontend-vxzh.onrender.com/) | **Tech:** `Python` • `FastAPI` • `XGBoost` • `PostgreSQL` • `SHAP` • `Docker`
-- **Inference Speed:** Benchmarked single-transaction REST latency at **4.08ms p50 / 5.32ms p95** (~228 req/sec).
-- **Imbalanced Data Modeling:** Trained an XGBoost classifier with SMOTE oversampling on **284,807 financial transactions**, maintaining **97.92% ROC-AUC** and **88.78% fraud recall**.
-- **Explainability:** Real-time SHAP feature attribution breakdown for every scored transaction.
-
----
-
-### 📊 GitHub Activity
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Nikhil-VS1811&show_icons=true&theme=radical&rank_icon=github" alt="Nikhil's GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Nikhil-VS1811&theme=radical" alt="GitHub Streak" />
-</p>
+- **Happiest Health Digital Twin Challenge 2026:** National Top 10 (only team from Karnataka).
+- **Amazon ML Challenge 2026:** AIR 1200 / 32,000+ teams (`99.54%` precision, `0.984 F0.5` on 1.73M vs ~10M entity resolution).
+- **India Builds with Claude:** Shortlisted Top 150 builders (Anthropic, Razorpay, Peak XV).
+- **Certifications & CP:** AWS Cloud Foundations · OCI 2025 Certified Data Science & Generative AI Professional · Amazon ML Summer School 2026 Shortlist (`31,821 / 134,421`) · 300+ DSA problems solved.
